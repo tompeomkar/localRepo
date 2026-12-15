@@ -1,0 +1,11 @@
+h1{
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    background-color: brown;
+    color: white;
+
+    justify-content: center;
+    align-items: center;
+
+}
